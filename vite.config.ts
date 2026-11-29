@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Android/Capacitor uses the root path; GitHub Pages serves this project
+    // under /Mirror-and-Lens/, so only that build needs the repository base.
+    base: process.env.GITHUB_PAGES === 'true' ? '/Mirror-and-Lens/' : '/',
     plugins: [
       react(),
       tailwindcss(),
