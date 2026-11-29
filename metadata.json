@@ -1,0 +1,8 @@
+{
+  "name": "Optica 3D — Geometrical Optics Laboratory",
+  "description": "Interactive 3D geometrical optics simulator for exploring image location, nature, and size across concave and convex mirrors and lenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
